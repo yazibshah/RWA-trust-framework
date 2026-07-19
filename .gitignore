@@ -1,0 +1,13 @@
+# Foundry build artifacts
+out/
+cache/
+
+# Node
+node_modules/
+
+# Env / secrets
+.env
+.env.*
+
+# Foundry broadcast logs (keep if you want deploy history)
+broadcast/

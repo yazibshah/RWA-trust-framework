@@ -1,0 +1,25 @@
+{
+  "name": "trust-framework-offchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Off-chain scripts for signing credentials, managing EAS schemas/attestations, and maintaining the Bitstring Status List.",
+  "scripts": {
+    "sign-credential": "tsx offchain/signCredential.ts",
+    "register-schemas": "tsx offchain/registerSchemas.ts",
+    "attest": "tsx offchain/attest.ts",
+    "revoke": "tsx offchain/revoke.ts",
+    "generate-status-list": "tsx offchain/generateStatusList.ts",
+    "update-anchor": "tsx offchain/updateAnchor.ts",
+    "verify": "tsx offchain/verify.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "@ethereum-attestation-service/eas-sdk": "^2.7.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
